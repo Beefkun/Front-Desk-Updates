@@ -1,13 +1,15 @@
 {
-  "version": "0.34.3",
+  "version": "0.34.4",
   "released": "2026-11-07",
   "notes": [
-    "Phones, tablets and the Chromebook find the main computer again by themselves when its Wi-Fi address changes.",
-    "Support computers find a moved main computer by its name in seconds, before searching the Wi-Fi.",
-    "The address-changed note no longer asks anyone to change the router."
+    "Scanning stations no longer ask to install the certificate when it's already installed.",
+    "Scanning stations look like the main computer: the check-in, student and log lists sit on white cards, and the doodles appear behind the screens.",
+    "The TV display finds the main computer again by itself when its Wi-Fi address changes, as phones and tablets do.",
+    "Add a student on a station lines up with the box beside it."
   ],
   "how": "Shahien will send you the new installer. Install it over the old one; your records stay as they are.",
   "installers": {
+    "0.34.4": "516e482e986029d423d0a7f44c2380f5dcfb127f886ef9eaf681ff72aeea039a",
     "0.34.3": "80debd726f95a70a3da8cd1fd03647ceb7134b74f76d8cea95986157bd7ba7be",
     "0.34.2": "949fd0edf3e59145317a1a6d7542fd7a3d342dc34f2c0f1b9fa99062d856d191",
     "0.34.1": "8be24f69d6a6c213512396f20df68ae53181ac1db7f02f0b19f9159ce28942dc",
@@ -18,10 +20,20 @@
     "0.32.2": "9235cd77877ca75ca574679a178f836dc6eae1a5ac16f143094bde9ced682342",
     "0.32.1": "68b249d1a41cc7143c34110db145a26840353ab017895abbe7a576c7694de651",
     "0.32.0": "afd1af4a343808b673a973de88001531ed79f827c81e03349eeb07acc718c66e",
-    "0.31.4": "e461534983acd4cf84f166d5ebfdac7b4bb8c9ffa56f08dd912d20df4ce0ad11",
-    "0.31.3": "fc4b8856870f08d8cf40c831567ed3df801b12e264f141c5b164c43f9d093d0f"
+    "0.31.4": "e461534983acd4cf84f166d5ebfdac7b4bb8c9ffa56f08dd912d20df4ce0ad11"
   },
   "packages": {
+    "0.34.4": {
+      "windows": {
+        "sha256": "516e482e986029d423d0a7f44c2380f5dcfb127f886ef9eaf681ff72aeea039a"
+      },
+      "linux": {
+        "sha256": "e38ca8eddfa2dfeaa4fbf899465eedd72a797421e440f314d8fda387f3739fba"
+      },
+      "mac": {
+        "sha256": "64cc8c25266994fb167fac9c5501af77206ebe0b43880098c8cb26fc1c0bf04f"
+      }
+    },
     "0.34.3": {
       "windows": {
         "sha256": "80debd726f95a70a3da8cd1fd03647ceb7134b74f76d8cea95986157bd7ba7be"
@@ -141,17 +153,6 @@
       },
       "mac": {
         "sha256": "b5743fa5c8bf888f585f53a3131b29fb03bca2e09d0901b2889ed1c0259aa053"
-      }
-    },
-    "0.31.3": {
-      "windows": {
-        "sha256": "fc4b8856870f08d8cf40c831567ed3df801b12e264f141c5b164c43f9d093d0f"
-      },
-      "linux": {
-        "sha256": "d54cb47df870c381b4c0fc4bbe8bedb8c37b47e38619314300eb099b2fe426b8"
-      },
-      "mac": {
-        "sha256": "0fc9c5ff5538f25a3ebf041d3785f43cba7f57bacd88d86dda9b64476c62897c"
       }
     }
   }
