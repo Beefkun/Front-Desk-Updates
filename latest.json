@@ -1,14 +1,15 @@
 {
-  "version": "0.34.5",
-  "released": "2026-11-22",
+  "version": "0.34.6",
+  "released": "2026-12-05",
   "notes": [
-    "Fixing a shift with a clock-in at night says what to change instead of \"overlaps\".",
-    "Shifts can be fixed from support computers just as on the main computer.",
-    "\"Why\" on a shift edit is a list of the usual reasons, with Other to type your own.",
-    "Scanning stations confirm every check-in, even when the main computer is slow to pick it up."
+    "The main computer no longer runs out of memory after about an hour with several support computers connected.",
+    "Front Desk starts itself again when its window stops working, instead of leaving a frozen screen.",
+    "Front Desk starts itself again before the computer runs out of memory, when nearly all of it has been in use for 3 minutes, unless an earlier restart didn't give the memory back.",
+    "Front Desk notes how much memory the computer, it and its Chrome use in its log, as it starts and every 5 minutes."
   ],
   "how": "Shahien will send you the new installer. Install it over the old one; your records stay as they are.",
   "installers": {
+    "0.34.6": "962ddb3c87cd4bdab7429159b0d6213ce58b756a560d41c156cc6676e10ab828",
     "0.34.5": "90311e6e0b90329b4067a0403bf38e63dc67a330d9f4c28f8ed570a950a28980",
     "0.34.4": "516e482e986029d423d0a7f44c2380f5dcfb127f886ef9eaf681ff72aeea039a",
     "0.34.3": "80debd726f95a70a3da8cd1fd03647ceb7134b74f76d8cea95986157bd7ba7be",
@@ -19,10 +20,20 @@
     "0.33.1": "e36de2feda0d1555c69253219e189a38913e54a7bf87649cbecc7e9c429a6e9f",
     "0.33.0": "c753a93c37a76e26ad7c3522d11ce3bff7780e53fa83b464eb9085d691545448",
     "0.32.2": "9235cd77877ca75ca574679a178f836dc6eae1a5ac16f143094bde9ced682342",
-    "0.32.1": "68b249d1a41cc7143c34110db145a26840353ab017895abbe7a576c7694de651",
-    "0.32.0": "afd1af4a343808b673a973de88001531ed79f827c81e03349eeb07acc718c66e"
+    "0.32.1": "68b249d1a41cc7143c34110db145a26840353ab017895abbe7a576c7694de651"
   },
   "packages": {
+    "0.34.6": {
+      "windows": {
+        "sha256": "962ddb3c87cd4bdab7429159b0d6213ce58b756a560d41c156cc6676e10ab828"
+      },
+      "linux": {
+        "sha256": "6a19b311432de07c6da5e36299c535267a95e082018d8b365036172083482813"
+      },
+      "mac": {
+        "sha256": "419db44f6ff9a1b5ebda1ccd982b05cbf65d8025919cbe021986bdbd37ddd880"
+      }
+    },
     "0.34.5": {
       "windows": {
         "sha256": "90311e6e0b90329b4067a0403bf38e63dc67a330d9f4c28f8ed570a950a28980"
@@ -142,17 +153,6 @@
       },
       "mac": {
         "sha256": "af2fb1a43b650dad758b1e794c7571c3b8b35a984ac96a7c6f11ba602bbbd204"
-      }
-    },
-    "0.32.0": {
-      "windows": {
-        "sha256": "afd1af4a343808b673a973de88001531ed79f827c81e03349eeb07acc718c66e"
-      },
-      "linux": {
-        "sha256": "ef917838bb314a1d93ecd8035748cb49c37d6a356bcbb8b6515cddda2c01aec3"
-      },
-      "mac": {
-        "sha256": "06bbd7715e31f1c6a46bcfc953828691bde25dc20c69e1e9d03ac0d2ea8d32e6"
       }
     }
   }
